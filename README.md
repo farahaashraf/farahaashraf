@@ -1,4 +1,4 @@
-# Hi, hallo and 안녕 👋 I'm Farah :)  
+# Hi, I'm Farah :)  
 ML Engineer | Data Analyst  
 
 I build data-driven solutions using Machine Learning, SQL, and Power BI.  
